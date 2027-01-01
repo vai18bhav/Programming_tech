@@ -18,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/vai18bhav/Programming_tech/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/vai18bhav/Programming_tech/tree/master/0867-transpose-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vai18bhav/Programming_tech/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vai18bhav/Programming_tech/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
